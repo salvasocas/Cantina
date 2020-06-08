@@ -1,0 +1,57 @@
+<%= form_with(model: product, local: true) do |form| %>
+  <% if product.errors.any? %>
+    <div id="error_explanation">
+      <h2><%= pluralize(product.errors.count, "error") %> No sepudo guardar la foto por:</h2>
+
+      <ul>
+        <% product.errors.full_messages.each do |message| %>
+          <li><%= message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+<body>
+
+  <header class="header__devise"></header>
+
+  <div class="devise__container">
+    <div class="devise__container__sign_up">
+      <% if params[:action] == 'new' %>
+        <h2>Registrar Producto</h2>
+      <% else %>
+        <h2>Editar Producto</h2>
+      <% end %>
+      <div class="devise__sign_up__box">
+        <div class="devise__field">
+          <%= form.text_field :name, autocomplete: "off", placeholder: "Nombre" %>
+        </div>
+        <div class="devise__field">
+          <%= form.text_field :description, autocomplete: "off", placeholder: "Descripcion" %>
+        </div>
+        <div class="devise__field">
+          <%= form.text_field :stock, autocomplete: "off", placeholder: "Stock" %>
+        </div>
+        <div class="devise__field">
+          <%= form.text_field :price, autocomplete: "off", placeholder: "Precio" %>
+        </div>
+        <div class="devise__field">
+          <%= form.text_field :category_id, autocomplete: "off", placeholder: "Categoria" %>
+        </div>
+        <div class="devise__field">
+          <%= form.file_field :image, prompt: "Imagen"%>
+        </div>
+
+        <div class="devise__actions">
+          <%= form.submit "Crear" %>
+        </div>
+        
+        <%= link_to 'Ir al index', products_path %>
+
+        <% end %>
+      </div>
+    </div>
+  </div>
+  <footer class="footer__devise"></footer>
+</body>
+

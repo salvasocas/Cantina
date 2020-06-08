@@ -1,0 +1,41 @@
+<%= form_with(model: category, local: true) do |form| %>
+  <% if category.errors.any? %>
+    <div id="error_explanation">
+      <h2><%= pluralize(category.errors.count, "error") %> No sepudo guardar la foto por:</h2>
+
+      <ul>
+        <% category.errors.full_messages.each do |message| %>
+          <li><%= message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+<body>
+
+  <header class="header__devise"></header>
+
+  <div class="devise__container">
+    <div class="devise__container__sign_up">
+      <% if params[:action] == 'new' %>
+        <h2>Registrar Categoria</h2>
+      <% else %>
+        <h2>Editar Categoria</h2>
+      <% end %>
+      <div class="devise__sign_up__box">
+        <div class="devise__field">
+          <%= form.text_field :name, autocomplete: "off", placeholder: "Nombre" %>
+        </div>
+
+        <div class="devise__actions">
+          <%= form.submit "Crear" %>
+        </div>
+
+        <%= link_to 'Ir al index', categories_path %>
+        
+        <% end %>
+      </div>
+    </div>
+  </div>
+  <footer class="footer__devise"></footer>
+</body>

@@ -1,3 +1,34 @@
-// Place all the styles related to the Profiles controller here.
-// They will automatically be included in application.css.
-// You can use Sass (SCSS) here: https://sass-lang.com/
+.main__profile {
+  background-color: #eee;
+}
+
+.main__profile__container {
+  font-size: 1rem;
+  width: 80%;
+  padding: 0 20px 20px;
+  margin: 0 auto;
+}
+
+h1.main__title{
+  font-size: 24px;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.main__profile__value__container{
+  margin-bottom: 36px;
+  position: relative;
+  padding: 0;
+  border-radius: 4px;
+  background-color: #fff;
+  box-shadow: 0 0 1px 1px rgba(0,0,0,.07), 0 1px 2px 0 rgba(0,0,0,.25);
+}
+
+.main__profile__value {
+  box-sizing: border-box;
+  border-bottom: 1px solid #eee;
+  font-size: 16px;
+  padding: 13px 18px;
+  display: flex;
+  justify-content: space-around;
+}

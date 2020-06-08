@@ -10,3 +10,13 @@ $ rails g controller Products index show new edit
 $ rails g controller Categories index show new edit
 $ rails g controller Details index show new edit
 $ rails g controller Invoices index show new edit
+
+$ gem 'devise'
+$ bundle install
+$ rails generate devise:install
+$ rails generate devise user
+$ rails g devise:views
+
+$ rails g migration add_user_id_to_profiles user:references
+
+$ rails active_storage:install

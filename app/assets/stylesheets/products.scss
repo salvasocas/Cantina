@@ -1,3 +1,219 @@
-// Place all the styles related to the Products controller here.
-// They will automatically be included in application.css.
-// You can use Sass (SCSS) here: https://sass-lang.com/
+body {
+  margin: 0;
+  font-size: 13px;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* --------------------------- Header --------------------------- */
+header {
+  width: 100%;
+  flex: 0px 0px auto;
+}
+
+nav {
+  width: 100%;
+}
+
+.nav__logobar {
+  width: 100%;
+  height: 43px;
+  background-color: #232f3e;
+  border-bottom: solid;
+  border-bottom-width: thin;
+  border-color: #cccccc;
+}
+
+.nav__menu {
+  float: left;
+  padding: 13px 15px 12px 15px;
+}
+
+.nav__menu__hamburguer a:visited, a:link {
+  width: 20px;
+  height: 20px;
+  text-decoration: none;
+}
+
+.fa-align-justify {
+  color: #FFF;
+}
+
+
+/*--------------------------- Navegacion ---------------------------*/
+
+.nav__search__bar {
+  width: 100%;
+  height: 50px;
+  background-color: #232f3e;
+}
+
+.nav_search_form{
+  font-size: 0px;
+  width: 100%;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav__input {
+  height: 44px;
+  font-size:15px;
+  vertical-align: middle;
+  width: 85%;
+  border: 0;
+  border-radius: 3px 0px 0px 3px;
+}
+
+.nav__buttom {
+  background-image: url("img/lupa.png");
+  background-color: #fcbb6a;
+  width: 32px;
+  height: 46px;
+  background-size: 32px 46px;
+  border: 0;
+  vertical-align: middle;
+}
+
+
+/* --------------------------- Localizacion --------------------------- */
+
+.nav__sub__nav {
+  width: 100%;
+  height: 44px;
+  background-color: #37475A;
+}
+
+.nav__location {    
+  float: left;
+  padding: 12px 10px 12px 10px;
+  height: 20px;
+  width: 90%;
+  color: #fff;
+}
+
+/* --------------------------- Main --------------------------- */
+
+main {
+  width: 100%;
+  flex: 1 0 auto;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.main__content {
+  width: 95%;
+  height: 18.18vh;
+  border-top: solid;
+  border-top-width: 1.5px;
+  border-color: lightgray;
+  padding: 0px 4px 0px 4px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.main_content_spacing {
+  width: 100%;
+  height: 13px;
+}
+
+.main__content__image {
+  width: 24%;
+  height: 114px;
+  padding: 0px 15px 0px 15px;
+}
+
+.main__content__information {
+  width: 60%;
+  height: 114px;
+  padding: 0px 4px 0px 4px;
+}
+
+.main__content_description {
+  margin: 0px;
+  width: auto;
+  font-size: 15px;
+}
+
+.main__content__price {
+  font-size: 13px;
+  padding-top: 5px;
+  margin: 0px;
+}
+
+/* --------------------------- Footer --------------------------- */
+
+footer {
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+footer a:visited {
+  text-decoration: none;
+  color: #fff;
+}
+
+.nav__footer_gotop {
+  width: 100%;
+  height: 45px;
+  padding-top: 5px;
+  text-align: center;
+  background-color: #37475A;
+}
+
+.nav__footer__b {
+  text-transform: uppercase;
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 30px;
+}
+
+.nav__footer__links {
+  margin: 0;
+  padding: 0 20px 25px 20px;
+  background-color: #232F3E;
+  border: 0;
+  height: 150px;
+}
+
+.nav__footer__link__right {
+  float: right;
+  clear: right;
+  padding-left: 4px;
+  padding-right: 0;
+  width: 50%;
+  display: block;
+  margin-bottom: 0;
+  margin-top: 25px;
+}
+
+.nav__footer__link__left {
+  width: 50%;
+  display: block;
+  margin-bottom: 0;
+  padding-right: 4px;
+  padding-top: 25px;
+}
+
+.nav__footer__a {
+  font-size: 15px;
+  line-height: 16px;
+}
+
+@media (min-width: 768px){
+  .main__content {
+    width: 95%;
+    height: 50vh;
+    border-top: solid;
+    border-top-width: 1.5px;
+    border-color: lightgray;
+    padding: 0px 4px 0px 4px;
+    display: flex;
+    flex-wrap: wrap;
+  }
+}

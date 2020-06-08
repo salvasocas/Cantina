@@ -1,2 +1,16 @@
 <h1>Invoices#show</h1>
-<p>Find me in app/views/invoices/show.html.erb</p>
+
+<div>
+  <strong>Fecha: </strong>
+  <%= @invoice.date %>
+</div>
+<div>
+  <strong>Total: </strong>
+  <%= @invoice.total %>
+</div>
+<div>
+  <strong>Usuario: </strong>
+  <%= @invoice.profile_id %>
+</div>
+
+<%= link_to 'Ir al index', categories_path %>

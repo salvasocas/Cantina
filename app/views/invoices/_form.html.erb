@@ -1,0 +1,62 @@
+<%= form_with(model: invoice, local: true) do |form| %>
+  <% if invoice.errors.any? %>
+    <div id="error_explanation">
+      <h2><%= pluralize(invoice.errors.count, "error") %> No sepudo guardar la Factura por:</h2>
+
+      <ul>
+        <% invoice.errors.full_messages.each do |message| %>
+          <li><%= message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+<body>
+
+  <header class="header__devise"></header>
+
+  <div class="devise__container">
+    <div class="devise__container__sign_up">
+      <% if params[:action] == 'new' %>
+        <h2>Registrar Factura</h2>
+      <% else %>
+        <h2>Editar Factura</h2>
+      <% end %>
+      <div class="devise__sign_up__box">
+        <div class="devise__field">
+          <%= form.text_field :date, autocomplete: "off", placeholder: "Fecha" %>
+        </div>
+        <div class="devise__field">
+          <%= form.text_field :total, autocomplete: "off", placeholder: "Total" %>
+        </div>
+        <div class="devise__field">
+          <%= form.text_field :profile_id, autocomplete: "off", placeholder: "Usuario" %>
+        </div>
+
+        <% form.fields_for :details do |detail_form| %>
+
+          <div class="devise__field">
+            <%= detail_form.text_field :product_price_per_unit, autocomplete: "off", placeholder: "Precio por unidad" %>
+          </div>
+          <div class="devise__field">
+            <%= detail_form.text_field :product_quantity, autocomplete: "off", placeholder: "Cantidad" %>
+          </div>
+          <div class="devise__field">
+            <%= detail_form.text_field :product_total, autocomplete: "off", placeholder: "Total producto" %>
+          </div>
+          <div class="devise__field">
+            <%#= detail_form.text_field :product_id, autocomplete: "off", placeholder: "Producto" %>
+          </div>
+
+        <% end %>
+
+        <div class="devise__actions">
+          <%= form.submit "Crear" %>
+        </div>
+
+        <% end %>
+      </div>
+    </div>
+  </div>
+  <footer class="footer__devise"></footer>
+</body>

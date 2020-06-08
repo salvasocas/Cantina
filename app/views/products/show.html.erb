@@ -1,2 +1,58 @@
-<h1>Products#show</h1>
-<p>Find me in app/views/products/show.html.erb</p>
+<header>
+  <nav>
+    <div class="nav__logobar">
+      <div class="nav__menu">
+        <a href="#" class="nav__menu__hamburguer"></a><i class="fas fa-align-justify fa-lg"></i></a>
+      </div>
+    </div>
+    <div class="nav__search__bar">
+      <form class="nav_search_form">
+        <input type="text" class="nav__input" placeholder="Search...">
+        <input type="button" class="nav__buttom">
+      </form>
+    </div>
+    <div class="nav__sub__nav">
+      <div class="nav__location">
+        <i class="fas fa-map-marker-alt"></i>
+        <span class="nav__location__information">Deliver to Venezuela</span>
+      </div>
+    </div>
+  </nav>
+</header>
+<main>
+  <div class="main__content">
+    <div class="main_content_spacing"></div>
+      <%= image_tag(@product.image, class: 'main__content__image') %>
+    <div class="main__content__information">
+      <p class="main__content_description"> <%= @product.name %> <%= @product.description %> </p>
+      <p class="main__content__price"> <%= @product.price %>$</p>
+    </div> 
+  </div>
+</main>
+<footer>
+  <div class="nav__footer_gotop">
+    <a class="nav__footer__gotop_text" href="#top">
+      <i class="fas fa-sort-up"></i> 
+      <b class="nav__footer__b">Top of page</b>
+    </a>
+  </div>
+  <ul class="nav__footer__links">
+    <li class="nav__footer__link__right">
+      <a class="nav__footer__a" href="">Hola</a>
+    </li>
+    <li class="nav__footer__link__right">
+      <a class="nav__footer__a" href="">Hola</a>
+    </li>
+    <li class="nav__footer__link__left">
+      <a class="nav__footer__a" href="">Hola</a>
+    </li>
+    <li class="nav__footer__link__left">
+      <a class="nav__footer__a" href="">Hola</a>
+    </li>
+    <li class="nav__footer__link__left">
+      <a class="nav__footer__a" href="">Your Recommendations</a>
+    </li>
+  </ul>
+</footer>
+
+<p><%= link_to 'Index', products_path %></p>

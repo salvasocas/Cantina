@@ -1,0 +1,52 @@
+<%= form_with(model: profile, local: true) do |form| %>
+  <% if profile.errors.any? %>
+    <div id="error_explanation">
+      <h2><%= pluralize(profile.errors.count, "error") %> No sepudo guardar el perfil por:</h2>
+
+      <ul>
+        <% profile.errors.full_messages.each do |message| %>
+          <li><%= message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+<body>
+
+  <header class="header__devise"></header>
+
+  <div class="devise__container">
+    <div class="devise__container__sign_up">
+      <% if params[:action] == 'new' %>
+        <h2>Registrar Perfil</h2>
+      <% else %>
+        <h2>Editar Perfil</h2>
+      <% end %>
+      <div class="devise__sign_up__box">
+
+        <div class="devise__field">
+          <%= form.text_field :first_name, autocomplete: "off", placeholder: "Nombre" %>
+        </div>
+
+        <div class="devise__field">
+          <%= form.text_field :last_name, autocomplete: "off", placeholder: "Apellido" %>
+        </div>
+
+        <div class="devise__field">
+          <%= form.text_field :balance, autocomplete: "off", placeholder: "Balance" %>
+        </div>
+
+        <div class="devise__field">
+          <%= form.text_field :ci, autocomplete: "off", placeholder: "CI" %>
+        </div>
+
+        <div class="devise__actions">
+          <%= form.submit "Crear" %>
+        </div>
+        
+        <% end %>
+      </div>
+    </div>
+  </div>
+  <footer class="footer__devise"></footer>
+</body>
